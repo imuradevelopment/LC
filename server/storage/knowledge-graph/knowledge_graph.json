@@ -1,0 +1,2668 @@
+{
+  "nodes": [
+    {
+      "id": "knowledgeorganizer",
+      "name": "KnowledgeOrganizer",
+      "type": "TECHNOLOGY",
+      "description": "個人の知識を自動整理・統合するAIアシスタント",
+      "importance": 10,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "KnowledgeOrganizer テストドキュメント",
+            "KnowledgeOrganizerの動作",
+            "KnowledgeOrganizerは"
+          ]
+        },
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "KnowledgeOrganizerのテスト用文書"
+          ]
+        }
+      ],
+      "totalMentions": 4
+    },
+    {
+      "id": "node.js",
+      "name": "Node.js",
+      "type": "TECHNOLOGY",
+      "description": "バックエンド技術",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Node.js + Express + LangChain"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "type": "TECHNOLOGY",
+      "description": "バックエンドフレームワーク",
+      "importance": 6,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Node.js + Express + LangChain"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "type": "TECHNOLOGY",
+      "description": "バックエンドライブラリ",
+      "importance": 6,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Node.js + Express + LangChain"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "nuxt3",
+      "name": "Nuxt3",
+      "type": "TECHNOLOGY",
+      "description": "フロントエンドフレームワーク",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Nuxt3 + Vue 3 + Tailwind CSS"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "vue 3",
+      "name": "Vue 3",
+      "type": "TECHNOLOGY",
+      "description": "フロントエンドフレームワーク",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Nuxt3 + Vue 3 + Tailwind CSS"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "tailwind css",
+      "name": "Tailwind CSS",
+      "type": "TECHNOLOGY",
+      "description": "CSSフレームワーク",
+      "importance": 6,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Nuxt3 + Vue 3 + Tailwind CSS"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "azure openai gpt-4",
+      "name": "Azure OpenAI GPT-4",
+      "type": "TECHNOLOGY",
+      "description": "AIモデル",
+      "importance": 8,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Azure OpenAI GPT-4, Google Gemini"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "google gemini",
+      "name": "Google Gemini",
+      "type": "TECHNOLOGY",
+      "description": "AIモデル",
+      "importance": 8,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "Azure OpenAI GPT-4, Google Gemini"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "知識グラフ",
+      "name": "知識グラフ",
+      "type": "CONCEPT",
+      "description": "知識をグラフ構造で表現したもの",
+      "importance": 5,
+      "documents": [
+        {
+          "fileId": "18cb5bee67c3b4318755d71989892cc3",
+          "documentName": "test-document.txt",
+          "mentions": [
+            "知識グラフの可視化"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "機械学習",
+      "name": "機械学習",
+      "type": "TECHNOLOGY",
+      "description": "データから自動的にパターンを学習する技術",
+      "importance": 9,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "機械学習",
+            "AI技術"
+          ]
+        }
+      ],
+      "totalMentions": 2
+    },
+    {
+      "id": "自然言語処理",
+      "name": "自然言語処理",
+      "type": "TECHNOLOGY",
+      "description": "コンピューターが人間の言語を理解し処理する技術",
+      "importance": 9,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "自然言語処理",
+            "AI技術"
+          ]
+        }
+      ],
+      "totalMentions": 2
+    },
+    {
+      "id": "深層学習",
+      "name": "深層学習",
+      "type": "TECHNOLOGY",
+      "description": "多層ニューラルネットワークを使用した学習手法",
+      "importance": 8,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "深層学習",
+            "AI技術"
+          ]
+        }
+      ],
+      "totalMentions": 2
+    },
+    {
+      "id": "ai技術",
+      "name": "AI技術",
+      "type": "CONCEPT",
+      "description": "人工知能技術の総称",
+      "importance": 10,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "AI技術",
+            "AI技術",
+            "AI技術"
+          ]
+        }
+      ],
+      "totalMentions": 3
+    },
+    {
+      "id": "画像認識",
+      "name": "画像認識",
+      "type": "TECHNOLOGY",
+      "description": "画像を認識する技術",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "画像認識と画像生成"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "画像生成",
+      "name": "画像生成",
+      "type": "TECHNOLOGY",
+      "description": "画像を生成する技術",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "画像認識と画像生成"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "音声認識",
+      "name": "音声認識",
+      "type": "TECHNOLOGY",
+      "description": "音声を認識する技術",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "音声認識と音声合成"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "音声合成",
+      "name": "音声合成",
+      "type": "TECHNOLOGY",
+      "description": "音声を合成する技術",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "音声認識と音声合成"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "自動翻訳システム",
+      "name": "自動翻訳システム",
+      "type": "TECHNOLOGY",
+      "description": "自動で言語を翻訳するシステム",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "自動翻訳システム"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "推薦システム",
+      "name": "推薦システム",
+      "type": "TECHNOLOGY",
+      "description": "ユーザーに合った情報を推薦するシステム",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "推薦システム"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    },
+    {
+      "id": "自動運転技術",
+      "name": "自動運転技術",
+      "type": "TECHNOLOGY",
+      "description": "自動で車を運転する技術",
+      "importance": 7,
+      "documents": [
+        {
+          "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+          "documentName": "test-document.md",
+          "mentions": [
+            "自動運転技術"
+          ]
+        }
+      ],
+      "totalMentions": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Node.js",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Node.js",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Express",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Express",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "LangChain",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "LangChain",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Nuxt3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Nuxt3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Vue 3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Vue 3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Tailwind CSS",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Tailwind CSS",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Azure OpenAI GPT-4",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Azure OpenAI GPT-4",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "機械学習",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "自然言語処理",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "深層学習",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "AI技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "画像認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "画像生成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "音声認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "KnowledgeOrganizer",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "Express",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "Express",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "LangChain",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "LangChain",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "Nuxt3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "Nuxt3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "Vue 3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "Vue 3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "Tailwind CSS",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "Tailwind CSS",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "Azure OpenAI GPT-4",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "Azure OpenAI GPT-4",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Node.js",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Node.js",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "LangChain",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Express",
+      "target": "LangChain",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "Nuxt3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Express",
+      "target": "Nuxt3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "Vue 3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Express",
+      "target": "Vue 3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "Tailwind CSS",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Express",
+      "target": "Tailwind CSS",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "Azure OpenAI GPT-4",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Express",
+      "target": "Azure OpenAI GPT-4",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Express",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Express",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Express",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "Nuxt3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "LangChain",
+      "target": "Nuxt3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "Vue 3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "LangChain",
+      "target": "Vue 3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "Tailwind CSS",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "LangChain",
+      "target": "Tailwind CSS",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "Azure OpenAI GPT-4",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "LangChain",
+      "target": "Azure OpenAI GPT-4",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "LangChain",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "LangChain",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "LangChain",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Vue 3",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Vue 3",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Tailwind CSS",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Tailwind CSS",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Azure OpenAI GPT-4",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Azure OpenAI GPT-4",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Nuxt3",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "Tailwind CSS",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Vue 3",
+      "target": "Tailwind CSS",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "Azure OpenAI GPT-4",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Vue 3",
+      "target": "Azure OpenAI GPT-4",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Vue 3",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Vue 3",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Vue 3",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "Azure OpenAI GPT-4",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "Azure OpenAI GPT-4",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "Google Gemini",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "Google Gemini",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Azure OpenAI GPT-4",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "知識グラフ",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.txt"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "機械学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "Google Gemini",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "知識グラフ",
+      "target": "AI技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: CONCEPT",
+      "strength": 3,
+      "evidence": "両方ともCONCEPTに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "自然言語処理",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "自然言語処理",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "深層学習",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "AI技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "画像認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "画像生成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "音声認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "機械学習",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "機械学習",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "深層学習",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "深層学習",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "AI技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "画像認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "画像生成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "音声認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自然言語処理",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "深層学習",
+      "target": "AI技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "画像認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "画像認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "深層学習",
+      "target": "画像生成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "深層学習",
+      "target": "音声認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "深層学習",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "深層学習",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "深層学習",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "深層学習",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "深層学習",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "AI技術",
+      "target": "画像認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "AI技術",
+      "target": "画像生成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "AI技術",
+      "target": "音声認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "AI技術",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "AI技術",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "AI技術",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "AI技術",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像認識",
+      "target": "画像生成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像認識",
+      "target": "画像生成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像認識",
+      "target": "音声認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像認識",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像認識",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像認識",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像認識",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像認識",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像認識",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像認識",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像認識",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像認識",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像生成",
+      "target": "音声認識",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像生成",
+      "target": "音声認識",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像生成",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像生成",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像生成",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像生成",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像生成",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像生成",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "画像生成",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "画像生成",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "音声認識",
+      "target": "音声合成",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "音声認識",
+      "target": "音声合成",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "音声認識",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "音声認識",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "音声認識",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "音声認識",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "音声認識",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "音声認識",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "音声合成",
+      "target": "自動翻訳システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "音声合成",
+      "target": "自動翻訳システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "音声合成",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "音声合成",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "音声合成",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "音声合成",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自動翻訳システム",
+      "target": "推薦システム",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自動翻訳システム",
+      "target": "推薦システム",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "自動翻訳システム",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "自動翻訳システム",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    },
+    {
+      "source": "推薦システム",
+      "target": "自動運転技術",
+      "type": "CO_OCCURS",
+      "description": "1個の文書で共起",
+      "strength": 2,
+      "evidence": "共通文書: test-document.md"
+    },
+    {
+      "source": "推薦システム",
+      "target": "自動運転技術",
+      "type": "SAME_TYPE",
+      "description": "同じタイプ: TECHNOLOGY",
+      "strength": 3,
+      "evidence": "両方ともTECHNOLOGYに分類される"
+    }
+  ],
+  "documents": {
+    "18cb5bee67c3b4318755d71989892cc3": {
+      "name": "test-document.txt",
+      "summary": "KnowledgeOrganizerは、個人の知識を自動整理・統合するAIアシスタントです。Node.js、Express、LangChainなどの技術を用いて開発されており、Azure OpenAI GPT-4やGoogle GeminiなどのAIモデルを利用しています。",
+      "keyTopics": [
+        "KnowledgeOrganizer",
+        "AIアシスタント",
+        "知識整理",
+        "技術仕様",
+        "今後の展望"
+      ]
+    },
+    "fd12e03e6cbd362dbded4fcab4dc57b0": {
+      "name": "test-document.md",
+      "summary": "この文書は、KnowledgeOrganizerによるAI技術に関するテスト文書であり、機械学習、自然言語処理、深層学習といった主要なAI技術とその応用分野について説明している。",
+      "keyTopics": [
+        "AI技術",
+        "機械学習",
+        "自然言語処理",
+        "深層学習",
+        "AIの応用分野"
+      ]
+    }
+  },
+  "createdAt": "2025-08-23T12:15:29.260Z",
+  "totalNodes": 21,
+  "totalEdges": 283
+}

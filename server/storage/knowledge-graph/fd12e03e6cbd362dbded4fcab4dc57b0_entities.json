@@ -1,0 +1,129 @@
+{
+  "entities": [
+    {
+      "name": "KnowledgeOrganizer",
+      "type": "ORGANIZATION",
+      "description": "この文書を作成した組織",
+      "importance": 8,
+      "mentions": [
+        "KnowledgeOrganizerのテスト用文書"
+      ]
+    },
+    {
+      "name": "機械学習",
+      "type": "TECHNOLOGY",
+      "description": "データから自動的にパターンを学習する技術",
+      "importance": 9,
+      "mentions": [
+        "機械学習",
+        "AI技術"
+      ]
+    },
+    {
+      "name": "自然言語処理",
+      "type": "TECHNOLOGY",
+      "description": "コンピューターが人間の言語を理解し処理する技術",
+      "importance": 9,
+      "mentions": [
+        "自然言語処理",
+        "AI技術"
+      ]
+    },
+    {
+      "name": "深層学習",
+      "type": "TECHNOLOGY",
+      "description": "多層ニューラルネットワークを使用した学習手法",
+      "importance": 8,
+      "mentions": [
+        "深層学習",
+        "AI技術"
+      ]
+    },
+    {
+      "name": "AI技術",
+      "type": "CONCEPT",
+      "description": "人工知能技術の総称",
+      "importance": 10,
+      "mentions": [
+        "AI技術",
+        "AI技術",
+        "AI技術"
+      ]
+    },
+    {
+      "name": "画像認識",
+      "type": "TECHNOLOGY",
+      "description": "画像を認識する技術",
+      "importance": 7,
+      "mentions": [
+        "画像認識と画像生成"
+      ]
+    },
+    {
+      "name": "画像生成",
+      "type": "TECHNOLOGY",
+      "description": "画像を生成する技術",
+      "importance": 7,
+      "mentions": [
+        "画像認識と画像生成"
+      ]
+    },
+    {
+      "name": "音声認識",
+      "type": "TECHNOLOGY",
+      "description": "音声を認識する技術",
+      "importance": 7,
+      "mentions": [
+        "音声認識と音声合成"
+      ]
+    },
+    {
+      "name": "音声合成",
+      "type": "TECHNOLOGY",
+      "description": "音声を合成する技術",
+      "importance": 7,
+      "mentions": [
+        "音声認識と音声合成"
+      ]
+    },
+    {
+      "name": "自動翻訳システム",
+      "type": "TECHNOLOGY",
+      "description": "自動で言語を翻訳するシステム",
+      "importance": 7,
+      "mentions": [
+        "自動翻訳システム"
+      ]
+    },
+    {
+      "name": "推薦システム",
+      "type": "TECHNOLOGY",
+      "description": "ユーザーに合った情報を推薦するシステム",
+      "importance": 7,
+      "mentions": [
+        "推薦システム"
+      ]
+    },
+    {
+      "name": "自動運転技術",
+      "type": "TECHNOLOGY",
+      "description": "自動で車を運転する技術",
+      "importance": 7,
+      "mentions": [
+        "自動運転技術"
+      ]
+    }
+  ],
+  "keyTopics": [
+    "AI技術",
+    "機械学習",
+    "自然言語処理",
+    "深層学習",
+    "AIの応用分野"
+  ],
+  "documentSummary": "この文書は、KnowledgeOrganizerによるAI技術に関するテスト文書であり、機械学習、自然言語処理、深層学習といった主要なAI技術とその応用分野について説明している。",
+  "fileId": "fd12e03e6cbd362dbded4fcab4dc57b0",
+  "originalName": "test-document.md",
+  "extractedAt": "2025-08-23T12:15:29.256Z",
+  "documentLength": 321
+}

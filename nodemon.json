@@ -1,0 +1,11 @@
+{
+  "ignore": [
+    "server/storage/**/*",
+    "client/**/*",
+    "test-document.md"
+  ],
+  "watch": [
+    "server/**/*.js"
+  ],
+  "ext": "js,json"
+}

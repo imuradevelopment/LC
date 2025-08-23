@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "name": "KnowledgeOrganizer",
+      "type": "TECHNOLOGY",
+      "description": "個人の知識を自動整理・統合するAIアシスタント",
+      "importance": 10,
+      "mentions": [
+        "KnowledgeOrganizer テストドキュメント",
+        "KnowledgeOrganizerの動作",
+        "KnowledgeOrganizerは"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "type": "TECHNOLOGY",
+      "description": "バックエンド技術",
+      "importance": 7,
+      "mentions": [
+        "Node.js + Express + LangChain"
+      ]
+    },
+    {
+      "name": "Express",
+      "type": "TECHNOLOGY",
+      "description": "バックエンドフレームワーク",
+      "importance": 6,
+      "mentions": [
+        "Node.js + Express + LangChain"
+      ]
+    },
+    {
+      "name": "LangChain",
+      "type": "TECHNOLOGY",
+      "description": "バックエンドライブラリ",
+      "importance": 6,
+      "mentions": [
+        "Node.js + Express + LangChain"
+      ]
+    },
+    {
+      "name": "Nuxt3",
+      "type": "TECHNOLOGY",
+      "description": "フロントエンドフレームワーク",
+      "importance": 7,
+      "mentions": [
+        "Nuxt3 + Vue 3 + Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Vue 3",
+      "type": "TECHNOLOGY",
+      "description": "フロントエンドフレームワーク",
+      "importance": 7,
+      "mentions": [
+        "Nuxt3 + Vue 3 + Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "type": "TECHNOLOGY",
+      "description": "CSSフレームワーク",
+      "importance": 6,
+      "mentions": [
+        "Nuxt3 + Vue 3 + Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Azure OpenAI GPT-4",
+      "type": "TECHNOLOGY",
+      "description": "AIモデル",
+      "importance": 8,
+      "mentions": [
+        "Azure OpenAI GPT-4, Google Gemini"
+      ]
+    },
+    {
+      "name": "Google Gemini",
+      "type": "TECHNOLOGY",
+      "description": "AIモデル",
+      "importance": 8,
+      "mentions": [
+        "Azure OpenAI GPT-4, Google Gemini"
+      ]
+    },
+    {
+      "name": "知識グラフ",
+      "type": "CONCEPT",
+      "description": "知識をグラフ構造で表現したもの",
+      "importance": 5,
+      "mentions": [
+        "知識グラフの可視化"
+      ]
+    }
+  ],
+  "keyTopics": [
+    "KnowledgeOrganizer",
+    "AIアシスタント",
+    "知識整理",
+    "技術仕様",
+    "今後の展望"
+  ],
+  "documentSummary": "KnowledgeOrganizerは、個人の知識を自動整理・統合するAIアシスタントです。Node.js、Express、LangChainなどの技術を用いて開発されており、Azure OpenAI GPT-4やGoogle GeminiなどのAIモデルを利用しています。",
+  "fileId": "18cb5bee67c3b4318755d71989892cc3",
+  "originalName": "test-document.txt",
+  "extractedAt": "2025-08-23T12:15:23.989Z",
+  "documentLength": 473
+}

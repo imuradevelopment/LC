@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "fileId": "18cb5bee67c3b4318755d71989892cc3",
+    "originalName": "test-document.txt",
+    "filePath": "/home/miyaura/cursor/LC/LC/server/storage/documents/aa40e8a171876bec845ffa59fcda2dc0",
+    "fileSize": 975,
+    "uploadedAt": "2025-08-23T12:14:47.093Z",
+    "fileType": ".txt",
+    "processingStatus": "completed",
+    "wordCount": 55,
+    "summary": "KnowledgeOrganizer テストドキュメント\n\nこのドキュメントは、KnowledgeOrganizerの動作をテストするために作成されました。\n\n## 概要\nKnowledgeOrganizerは、個人の知識を自動整理・統合するAIアシスタントです。\n主な機能は以下の通りです：\n\n1.  ドキュメントの自動処理\n2.  インテリジェント検索\n\n## 技術仕様\n- バックエンド: Node.",
+    "keywords": [
+      "knowledgeorganizer",
+      "knowledgeorganizerai",
+      "nodejs",
+      "express",
+      "langchain",
+      "nuxt3",
+      "tailwind",
+      "azure",
+      "openai",
+      "gpt4"
+    ],
+    "contentType": "report",
+    "language": "ja",
+    "readingTime": 1,
+    "processedAt": "2025-08-23T12:14:47.095Z"
+  },
+  "content": "KnowledgeOrganizer テストドキュメント\n\nこのドキュメントは、KnowledgeOrganizerの動作をテストするために作成されました。\n\n## 概要\nKnowledgeOrganizerは、個人の知識を自動整理・統合するAIアシスタントです。\n主な機能は以下の通りです：\n\n1. ドキュメントの自動処理\n2. 内容の分析と分類\n3. 関連性の発見\n4. インテリジェント検索\n\n## 技術仕様\n- バックエンド: Node.js + Express + LangChain\n- フロントエンド: Nuxt3 + Vue 3 + Tailwind CSS\n- AI: Azure OpenAI GPT-4, Google Gemini\n\n## 特徴\nこのシステムの最大の特徴は、単純なファイル保存ではなく、AIが内容を理解し、\n関連性を見つけて自動的に整理することです。\n\n## 今後の展望\n将来的には以下の機能追加を予定：\n- 音声ファイルの処理\n- 画像からのテキスト抽出\n- 知識グラフの可視化\n- リアルタイム協業機能"
+}
